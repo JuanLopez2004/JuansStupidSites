@@ -1,0 +1,106 @@
+h1, h2, h3, h4, h5 {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 35px;
+}
+
+p {
+    color: black;
+}
+
+body {
+    background-color: rgb(242, 132, 42);
+    margin: 0; 
+    padding: 0;
+    overflow-x: hidden; 
+}
+
+.image-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px; 
+    margin: 20px 0;
+}
+
+.image-container img:nth-child(2) {
+    margin-top: 150px; 
+}
+
+img {
+    display: block; 
+    max-width: 100%;
+    
+}
+
+li a {
+  display: block;
+  color: black;
+  padding: 8px 16px;
+  text-decoration: none;
+}
+
+p.hero {
+    font-size: 25px;
+    color: rgb(8, 0, 255);
+}
+
+header {
+    background-color: rgb(255, 233, 206);
+    color: rgb(0, 0, 0);
+    margin: 0; 
+    padding: 5px 0; 
+    text-align: center;
+    width: 100%; 
+    border: 2px solid black;
+}
+
+.service-list {
+    background-color: antiquewhite;
+    justify-content: center;
+    padding: 10px;
+    border: 2px solid black;
+}
+
+.service-list:hover {
+    background-color: rgb(19, 205, 205);
+}
+
+.gif {
+    display: flex;
+    justify-content: center;
+    gap: 20px; 
+    margin: 20px 0;
+}
+
+.navbar {
+    background-color: antiquewhite;
+    border: 2px solid black;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+}
+
+.navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.navbar li {
+    margin: 0;
+}
+
+.navbar li a {
+    display: block;
+    color: black;
+    padding: 15px 20px;
+    text-decoration: none;
+    border-right: 1px solid black;
+    border-left: 1px solid black; 
+}
+
+.navbar li a:hover {
+    background-color: rgb(19, 205, 205);
+}

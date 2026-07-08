@@ -1,0 +1,47 @@
+body {
+    background-color: rgba(75, 143, 55, 0.623);
+    background-image: url('../assets/af.png');
+}
+
+h1 {
+    text-align: center;
+    font-size: 35px;
+}
+
+h1:hover {
+    color: #0e3302;
+    opacity: 0.7;
+}
+
+.video-container {
+    width: 100%;
+    max-width: 600px; 
+    margin: 20px auto;
+    text-align: center;
+}
+
+.video-container video {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border: 5px solid #000000; 
+}
+
+.iframe-container {
+    width: 100%;
+    max-width: 600px; 
+    margin: 20px auto;
+    text-align: center;
+}
+
+.iframe-container iframe {
+    border: 5px solid #000000; 
+}
+
+.audio-container {
+    width: 100%;
+    max-width: 600px; 
+    margin: 20px auto;
+    text-align: center;
+}
